@@ -8,7 +8,7 @@ export const quotes = [
 > — _Fyodor Dostoevsky, Crime and Punishment_`,
   `> “Alone, at the end of a universe humming a tune.”  
 > — _Miracle Musical_`,
-  `> “The whole idea that when you fall you gotta get up is bullshit. The whole thing is a fall. A perpetual state of grasping in the dark. It's not about getting up, it's about stumbling in the right direction. It's the only true way to move forward.”  
+  `> “The whole thing is a fall. A perpetual state of grasping in the dark. It's not about getting up, it's about stumbling in the right direction. It's the only true way to move forward.”  
 > — _Mr. Robot_`,
   `> “It gets easier. Every day it gets a little easier. But you gotta do it every day—that’s the hard part. But it does get easier.”  
 > — _BoJack Horseman_`,
