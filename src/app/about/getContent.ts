@@ -1,10 +1,7 @@
 
 export function getAboutContent() {
   return `<h4>contact</h4>
-<ul>
-<li>will hath at mit dot edu</li>
-<li><a href="https://www.admonymous.co/willhath">https://www.admonymous.co/willhath</a></li>
-</ul>
+<p>will hath at mit dot edu<br><a href="https://www.admonymous.co/willhath">https://www.admonymous.co/willhath</a></p>
 <h4>institutions/locations</h4>
 <ul>
 <li>Portland, OR</li>
