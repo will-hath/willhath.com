@@ -1,6 +1,10 @@
 
 export const tidbits = [
   {
+    date: `Friday, December 18, 2026`,
+    text: `Many speed bumps have two gaps in them —  thin, tire-width sections of flat road. They straddle the center line, and are spaced slightly wider than most passenger vehicle axles. Their purpose is to allow emergency vehicles to drive through them without having to slow down.`
+  },
+  {
     date: `Monday, April 20, 2026`,
     text: `Cabbage, Brussels Sprouts, Kohlrabi, Cauliflower, Broccolli, and Kale are all different variants of the same species of plant, *Brassica Oleracea*.`
   },
